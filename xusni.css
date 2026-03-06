@@ -1,0 +1,672 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+.ota{
+  min-height:100vh;
+  background:#f8f6f6;
+}
+
+.bola{
+  position:relative;
+  min-height:100vh;
+  background:url("rasmlar/sakura.jpg") center/cover no-repeat;
+  color:white;
+}
+
+.box{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg, rgba(3, 0, 0, 0.542), rgba(20, 1, 1, 0.384));
+}
+
+.box1{
+  position:relative;
+  z-index:2;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 50px;
+}
+
+.box3{
+  font-size:24px;
+  font-weight:bold;
+}
+
+.box2{
+  font-size:14px;
+}
+
+.phone{
+  font-size:18px;
+}
+
+.box4{
+  padding:10px 20px;
+  border:1px solid white;
+  color:white;
+  background-color: #e31b46;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+.box4 :hover{
+  background:#e35a1b;
+  color:#ffffff;
+}
+
+.box5{
+  position:relative;
+  z-index:2;
+  max-width:700px;
+  padding:120px 50px;
+}
+
+.title{
+  font-size:36px;
+  line-height:1.3;
+  margin-bottom:10px;
+}
+
+.title.strong{
+  font-size:40px;
+  color:#e31b46;
+}
+
+.boxx{
+  color:#e31b46;
+}
+
+.btn{
+  margin-top:25px;
+  padding:15px 30px;
+  background:#e31b46;
+  color:white;
+  border-radius:5px;
+  border: 1px solid white;
+  display:inline-block;
+  cursor:pointer;
+}
+
+.btn :hover{
+  background:#ffb703;
+}
+
+.btn1{
+  margin-top:30px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.fec{
+  font-size:16px;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.heading {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.highlight {
+    color: #e74c3c;
+}
+
+.cards {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background: #f9f9f9;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    flex: 1 1 500px;
+}
+
+.card-image {
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+}
+
+.img1 {
+    background-image: url('rasmlar/WIN_20250928_18_59_52_Pro.jpg'); 
+}
+
+.img2 {
+    background-image: url('rasmlar/WIN_20251228_17_13_16_Pro.jpg'); 
+}
+
+.card-text {
+    padding: 20px;
+}
+
+.card-text h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.card-text ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+}
+
+.card-text ul li {
+    margin-bottom: 10px;
+}
+
+.button {
+    display: inline-block;
+    background: #d9799c;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    font-weight: bold;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: white;
+  color: #d01550;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.highlight {
+  color: #c94e38;
+}
+
+.block {
+  display: flex;
+  align-items: center;
+  margin-bottom: 80px;
+  gap: 40px;
+}
+
+.block.reverse {
+  flex-direction: row-reverse;
+}
+
+.block-number {
+  font-size: 80px;
+  font-weight: bold;
+  color: #e0d9d2;
+  flex-shrink: 0;
+}
+
+.block-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.text {
+  max-width: 500px;
+}
+
+.subtitle {
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.point div {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #ec165a;
+  color: #fff;
+  text-align: center;
+  width: fit-content;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.image {
+  width: 500px;
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+}
+
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+}
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    background-image: url("WIN_20251228_17_13_16_Pro.jpg"); 
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    top: 0;
+    left: 0;
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    padding: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left {
+    width: 50%;
+    color: #ffffff;
+}
+
+.title {
+    font-size: 42px;
+    font-weight: bold;
+    color: #d6b98c;
+    margin-bottom: 25px;
+}
+
+.text {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 520px;
+}
+
+.card {
+    width: 380px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.card-list {
+    margin-bottom: 25px;
+}
+
+.item {
+    font-size: 14px;
+    margin-bottom: 10px;
+    padding-left: 15px;
+    position: relative;
+}
+
+.item::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    background: #c9a76a;
+    border-radius: 50%;
+    position: absolute;
+    left: 0;
+    top: 6px;
+}
+
+.btn {
+    width: 100%;
+    text-align: center;
+    background: #b71b5c;
+    color: white;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.estate-catalog * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.estate-catalog {
+    width: 100%;
+    background: #f5f5f5;
+    padding: 40px;
+    position: relative;
+}
+
+.estate-catalog .menu {
+    position: absolute;
+    right: 40px;
+    top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.estate-catalog .menu-item {
+    padding: 12px 18px;
+    border: 1px solid #b85c4a;
+    color: #b85c4a;
+    font-size: 14px;
+    cursor: pointer;
+    background: transparent;
+}
+
+.estate-catalog .menu-item.active {
+    background: #b85c4a;
+    color: #ffffff;
+}
+
+.real-estate *,
+.header *,
+.menu *,
+.info *,
+.stats * {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  background-color: #f3f3f3;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 20px 40px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.menu-item {
+  padding: 10px 18px;
+  font-size: 14px;
+  color: #a23b2a;
+  border: 1px solid #a23b2a;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #fff;
+}
+
+.menu-item.active {
+  background-color: #a23b2a;
+  color: #ffffff;
+}
+
+.menu-item.settings {
+  margin-left: auto;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f3f3f3;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 20px 40px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 8px; 
+}
+
+.menu-item {
+  padding: 8px 14px; 
+  font-size: 14px;
+  color: #a23b2a;
+  border: 1px solid #a23b2a;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #fff;
+  white-space: nowrap;
+}
+
+.menu-item.active {
+  background-color: #a23b2a;
+  color: #ffffff;
+}
+
+.menu-item.settings {
+  margin-left: auto;
+}
+
+.real-estate {
+  max-width: 1200px;
+  width: 100%;
+  margin: 40px auto;
+  background-color: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.image-box {
+  width: 100%;
+  height: 580px; 
+  background-image: url("WIN_20251018_21_49_26_Pro.jpg"); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.info {
+  padding: 28px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.desc {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.6;
+  margin-bottom: 22px;
+}
+
+.stats {
+  display: flex;
+  gap: 36px;
+}
+
+.stat {
+  text-align: center;
+}
+
+.num {
+  font-size: 18px;
+  font-weight: 700;
+  color: #000;
+}
+
+.label {
+  font-size: 13px;
+  color: #888;
+  margin-top: 4px;
+}
+
+
+.inkom-iso {
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.inkom-iso .inkom-bg {
+  position: relative;
+  height: 340px;
+  background-image: url("WIN_20251018_21_50_19_.jpg"); /* SHU RASMDAGI ORQA FON */
+  background-size: cover;
+  background-position: center;
+}
+
+.inkom-iso .inkom-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.inkom-iso .inkom-inner {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding-top: 70px;
+  color: #ffffff;
+}
+
+.inkom-iso .inkom-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.inkom-iso .inkom-text {
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+.inkom-iso .inkom-form {
+  display: flex;
+  gap: 15px;
+}
+
+.inkom-iso .inkom-input {
+  width: 260px;
+  padding: 15px 20px;
+  background: #ffffff;
+  color: #9a9a9a;
+  border-radius: 6px;
+}
+
+.inkom-iso .inkom-btn {
+  padding: 15px 30px;
+  background: #c79a6b;
+  color: #ffffff;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.inkom-iso .inkom-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 80px;
+  background: #f6f6f6;
+  font-size: 14px;
+  color: #777;
+}
+
+.inkom-iso .inkom-phone {
+  font-size: 16px;
+  font-weight: 600;
+  color: #555;
+}
